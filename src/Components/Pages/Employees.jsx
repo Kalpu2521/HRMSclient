@@ -5,7 +5,7 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@/Components/ui/dialog.jsx"
+} from "@/components/ui/dialog.jsx"
 import { useState } from "react"
 
 const Employees = () => {

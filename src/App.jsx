@@ -1,15 +1,15 @@
-import Login from './Components/Login';
-import Signup from './Components/Signup';
+import Login from './components/Login';
+import Signup from './components/Signup';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import Pannel from './Components/Admin/Pannel';
-import Dashboard from './Components/Admin/Dashboard';
-import Employees from './Components/Pages/Employees';
-import Attedence from './Components/Pages/Attedence';
-import Leave_Request from './Components/Pages/Leave_Request';
-import Payroll from './Components/Pages/Payroll';
-import Performance from './Components/Pages/Performance';
-import Reports from './Components/Pages/Reports';
-import Settings from './Components/Pages/Settings';
+import Pannel from './components/Admin/Pannel';
+import Dashboard from './components/Admin/Dashboard';
+import Employees from './components/Pages/Employees';
+import Attedence from './components/Pages/Attedence';
+import Leave_Request from './components/Pages/Leave_Request';
+import Payroll from './components/Pages/Payroll';
+import Performance from './components/Pages/Performance';
+import Reports from './components/Pages/Reports';
+import Settings from './components/Pages/Settings';
 export const App = () => {
   return (
     <>
